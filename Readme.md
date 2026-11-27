@@ -71,8 +71,8 @@ MongoDB • PostgreSQL • Redis • Docker • Git
 Vous avez un projet de bot ou de site web en tête ? Discutons-en !
 
 
-- 💬 **Discord :** `NexcusNode` *(à remplacer)*
-- ✉️ **Email :** [nexusnode13@gmail.com](mailto:nexusnode13@gmail.com) *(à remplacer)*
+- 💬 **Discord :** `NexcusNode`
+- ✉️ **Email :** [nexusnode13@gmail.com](mailto:nexusnode13@gmail.com)
 
 ---
 
